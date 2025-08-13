@@ -1,0 +1,496 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\common\\Layout.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\common\\Layout.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\common\\Navigation.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\common\\Navigation.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\carts\\CartList.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\Components\\carts\\CartList.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\carts\\addToCart.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\Components\\carts\\addToCart.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\login\\Login.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\Components\\login\\Login.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\login\\Register.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\Components\\login\\Register.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\login\\LogOut.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\Components\\login\\LogOut.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\ViewProdCart.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\Components\\products\\ViewProdCart.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\ViewProd.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\Components\\products\\ViewProd.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\UpdateProd.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\Components\\products\\UpdateProd.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\ProdList.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\Components\\products\\ProdList.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\DeleteProd.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\Components\\products\\DeleteProd.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\AddProd.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\Components\\products\\AddProd.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\InitialColor.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\Components\\InitialColor.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Store\\ColorSlice.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\Store\\ColorSlice.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\App.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client\\src\\App.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\models\\modelsUser.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\models\\modelsUser.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\models\\modelsCart.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\models\\modelsCart.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\models\\modelsProduct.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\models\\modelsProduct.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\routes\\routAuth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\routes\\routAuth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\routes\\routCart.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\routes\\routCart.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\routes\\routProduct.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\routes\\routProduct.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\routes\\routUser.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\routes\\routUser.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\config\\dbConn.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\config\\dbConn.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\controller\\userController.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\controller\\userController.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\controller\\productController.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\controller\\productController.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\controller\\authController.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\controller\\authController.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\controller\\cartController.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\controller\\cartController.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Layout.js",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\common\\Layout.js",
+              "RelativeDocumentMoniker": "client\\src\\common\\Layout.js",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\common\\Layout.js",
+              "RelativeToolTip": "client\\src\\common\\Layout.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-13T22:04:30.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Navigation.js",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\common\\Navigation.js",
+              "RelativeDocumentMoniker": "client\\src\\common\\Navigation.js",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\common\\Navigation.js",
+              "RelativeToolTip": "client\\src\\common\\Navigation.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-13T22:04:26.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CartList.jsx",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\carts\\CartList.jsx",
+              "RelativeDocumentMoniker": "client\\src\\Components\\carts\\CartList.jsx",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\carts\\CartList.jsx",
+              "RelativeToolTip": "client\\src\\Components\\carts\\CartList.jsx",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAmwCsAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-13T22:03:15.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "addToCart.jsx",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\carts\\addToCart.jsx",
+              "RelativeDocumentMoniker": "client\\src\\Components\\carts\\addToCart.jsx",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\carts\\addToCart.jsx",
+              "RelativeToolTip": "client\\src\\Components\\carts\\addToCart.jsx",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAAAwAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-13T22:03:09.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.jsx",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\login\\Login.jsx",
+              "RelativeDocumentMoniker": "client\\src\\Components\\login\\Login.jsx",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\login\\Login.jsx",
+              "RelativeToolTip": "client\\src\\Components\\login\\Login.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-13T22:02:54.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Register.jsx",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\login\\Register.jsx",
+              "RelativeDocumentMoniker": "client\\src\\Components\\login\\Register.jsx",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\login\\Register.jsx",
+              "RelativeToolTip": "client\\src\\Components\\login\\Register.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-13T22:02:50.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LogOut.jsx",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\login\\LogOut.jsx",
+              "RelativeDocumentMoniker": "client\\src\\Components\\login\\LogOut.jsx",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\login\\LogOut.jsx",
+              "RelativeToolTip": "client\\src\\Components\\login\\LogOut.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-13T22:02:43.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ViewProdCart.jsx",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\ViewProdCart.jsx",
+              "RelativeDocumentMoniker": "client\\src\\Components\\products\\ViewProdCart.jsx",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\ViewProdCart.jsx",
+              "RelativeToolTip": "client\\src\\Components\\products\\ViewProdCart.jsx",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAAAcAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-13T21:54:16.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ViewProd.jsx",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\ViewProd.jsx",
+              "RelativeDocumentMoniker": "client\\src\\Components\\products\\ViewProd.jsx",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\ViewProd.jsx",
+              "RelativeToolTip": "client\\src\\Components\\products\\ViewProd.jsx",
+              "ViewState": "AQIAACkAAAAAAAAAAAAmwDYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-13T21:54:12.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateProd.jsx",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\UpdateProd.jsx",
+              "RelativeDocumentMoniker": "client\\src\\Components\\products\\UpdateProd.jsx",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\UpdateProd.jsx",
+              "RelativeToolTip": "client\\src\\Components\\products\\UpdateProd.jsx",
+              "ViewState": "AQIAAKQAAAAAAAAAAAAmwLMAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-13T21:54:03.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProdList.jsx",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\ProdList.jsx",
+              "RelativeDocumentMoniker": "client\\src\\Components\\products\\ProdList.jsx",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\ProdList.jsx",
+              "RelativeToolTip": "client\\src\\Components\\products\\ProdList.jsx",
+              "ViewState": "AQIAADYAAAAAAAAAAAAmwEkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-13T21:53:57.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DeleteProd.jsx",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\DeleteProd.jsx",
+              "RelativeDocumentMoniker": "client\\src\\Components\\products\\DeleteProd.jsx",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\DeleteProd.jsx",
+              "RelativeToolTip": "client\\src\\Components\\products\\DeleteProd.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-13T21:53:51.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddProd.jsx",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\AddProd.jsx",
+              "RelativeDocumentMoniker": "client\\src\\Components\\products\\AddProd.jsx",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\products\\AddProd.jsx",
+              "RelativeToolTip": "client\\src\\Components\\products\\AddProd.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAmwDQAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-13T21:53:32.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InitialColor.jsx",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\InitialColor.jsx",
+              "RelativeDocumentMoniker": "client\\src\\Components\\InitialColor.jsx",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Components\\InitialColor.jsx",
+              "RelativeToolTip": "client\\src\\Components\\InitialColor.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-13T21:53:14.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ColorSlice.jsx",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Store\\ColorSlice.jsx",
+              "RelativeDocumentMoniker": "client\\src\\Store\\ColorSlice.jsx",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\Store\\ColorSlice.jsx",
+              "RelativeToolTip": "client\\src\\Store\\ColorSlice.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-13T21:50:03.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.js",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\App.js",
+              "RelativeDocumentMoniker": "client\\src\\App.js",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\client\\src\\App.js",
+              "RelativeToolTip": "client\\src\\App.js",
+              "ViewState": "AQIAABwAAAAAAAAAAAAAACYAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-13T21:49:53.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "modelsUser.js",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\models\\modelsUser.js",
+              "RelativeDocumentMoniker": "server\\models\\modelsUser.js",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\models\\modelsUser.js",
+              "RelativeToolTip": "server\\models\\modelsUser.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-13T21:48:47.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "modelsCart.js",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\models\\modelsCart.js",
+              "RelativeDocumentMoniker": "server\\models\\modelsCart.js",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\models\\modelsCart.js",
+              "RelativeToolTip": "server\\models\\modelsCart.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-13T21:48:44.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "routAuth.js",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\routes\\routAuth.js",
+              "RelativeDocumentMoniker": "server\\routes\\routAuth.js",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\routes\\routAuth.js",
+              "RelativeToolTip": "server\\routes\\routAuth.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-13T21:48:40.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "routCart.js",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\routes\\routCart.js",
+              "RelativeDocumentMoniker": "server\\routes\\routCart.js",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\routes\\routCart.js",
+              "RelativeToolTip": "server\\routes\\routCart.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-13T21:48:40.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "routProduct.js",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\routes\\routProduct.js",
+              "RelativeDocumentMoniker": "server\\routes\\routProduct.js",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\routes\\routProduct.js",
+              "RelativeToolTip": "server\\routes\\routProduct.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-13T21:48:39.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "routUser.js",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\routes\\routUser.js",
+              "RelativeDocumentMoniker": "server\\routes\\routUser.js",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\routes\\routUser.js",
+              "RelativeToolTip": "server\\routes\\routUser.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-13T21:48:37.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "dbConn.js",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\config\\dbConn.js",
+              "RelativeDocumentMoniker": "server\\config\\dbConn.js",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\config\\dbConn.js",
+              "RelativeToolTip": "server\\config\\dbConn.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-13T21:48:30.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "userController.js",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\controller\\userController.js",
+              "RelativeDocumentMoniker": "server\\controller\\userController.js",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\controller\\userController.js",
+              "RelativeToolTip": "server\\controller\\userController.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-13T21:43:25.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "modelsProduct.js",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\models\\modelsProduct.js",
+              "RelativeDocumentMoniker": "server\\models\\modelsProduct.js",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\models\\modelsProduct.js",
+              "RelativeToolTip": "server\\models\\modelsProduct.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-13T21:42:43.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "productController.js",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\controller\\productController.js",
+              "RelativeDocumentMoniker": "server\\controller\\productController.js",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\controller\\productController.js",
+              "RelativeToolTip": "server\\controller\\productController.js",
+              "ViewState": "AQIAACYAAAAAAAAAAAAAAC0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-13T21:43:05.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "authController.js",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\controller\\authController.js",
+              "RelativeDocumentMoniker": "server\\controller\\authController.js",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\controller\\authController.js",
+              "RelativeToolTip": "server\\controller\\authController.js",
+              "ViewState": "AQIAACMAAAAAAAAAAAAiwDYAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-13T21:43:02.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "cartController.js",
+              "DocumentMoniker": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\controller\\cartController.js",
+              "RelativeDocumentMoniker": "server\\controller\\cartController.js",
+              "ToolTip": "G:\\\u05E4\u05E8\u05D5\u05E0\u05D8\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E4\u05D9\u05D3\u05D1\u05E7 \u05E1\u05D5\u05E4\u05D9\\server\\controller\\cartController.js",
+              "RelativeToolTip": "server\\controller\\cartController.js",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAABsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-13T21:42:53.12Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

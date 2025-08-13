@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\client",
+    "\\client\\public",
+    "\\client\\src",
+    "\\client\\src\\common",
+    "\\client\\src\\Components",
+    "\\client\\src\\Components\\login",
+    "\\client\\src\\Store",
+    "\\server\\models",
+    "\\server\\public"
+  ],
+  "SelectedNode": "\\client\\src\\Components\\carts",
+  "PreviewInSolutionExplorer": false
+}
